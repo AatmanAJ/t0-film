@@ -6,6 +6,8 @@ A 53-second launch film rendered entirely from TypeScript: 1,316 frames at 1920x
 from one command. No video footage, images or After Effects project went into it. Every frame is a pure function of its
 number, down to the bristle marks in the green paint.
 
+https://github.com/user-attachments/assets/da5a955f-5542-42ab-901f-a4eb6613899c
+
 Fork it and make it yours. If you are a coding agent, start with [AGENTS.md](AGENTS.md).
 
 It is a study: a shot-for-shot recreation in code of the launch film for T:0 (t0.ai), made to learn how that film moves.
@@ -101,7 +103,7 @@ how the movements here were checked. It needs a folder of reference frames that 
 | Sound effects in `audio/effects` | CC0 1.0, credited one by one in [`audio/CREDITS.md`](audio/CREDITS.md) |
 | Instruments in `audio/instruments` | CC0 1.0, credited in [`audio/CREDITS.md`](audio/CREDITS.md) |
 | The score in `src/sound/score.ts` | [MIT](LICENSE), like the code |
-| `docs/preview.png` and the film you build | Here to show the film, not MIT: they carry the name and design described below |
+| `docs/preview.png`, the video and the film you build | Here to show the film, not MIT: they carry the name and design described below |
 
 The MIT licence covers the code. It does not cover the T:0 name and logo, its product screens, or the design of the
 original film, whose layout, words, timing and colours were measured from it. The original video, its frames and its
